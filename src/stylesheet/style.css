@@ -4,24 +4,39 @@ body{
 }
 .nav-box{
     display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    align-items: baseline;
+    justify-content: center;
     background-color: aqua;
 }
 
 .nav-page{
-    margin:10px;
+    position: absolute;
     background-color: brown;
 }
 
+.nav-page:first-child{
+    top:15px;
+    left:15px
+    
+}
 .nav-page img{
     width: 50px;
     height: 50px;
 }
 
 .top-box-main-page{
-    
+   width: auto;
+   height: 250px;
+   background-image:url(/media/tool-main-page.jpg);
+   background-size: cover;
+   text-align: center;
 }
 
+
+
+/*.top-box-main-page img{
+    width: 100%;
+}*/
+
+.central-box-main-page{
+    padding: 40px;
+}
