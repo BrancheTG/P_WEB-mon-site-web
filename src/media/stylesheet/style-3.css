@@ -1,0 +1,64 @@
+body{
+    margin:0;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+.nav-box{
+    display: flex;
+    width: auto;
+    height: 100px;
+    background-color: rgb(196, 216, 253);
+}
+
+.nav-logo {
+    position: absolute;
+    width: auto;
+    top:30px;
+    left: 15px;
+}
+
+.nav-logo img{
+    width: 40px;
+}
+
+.nav-page{
+    position:absolute;
+    width: auto;
+    top: 15px;
+    right: 20px;
+    font-size: 1rem ;
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    text-align: center;
+    color: white;
+}
+
+.nav-list{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+    justify-content: right;
+    padding: 10px;
+}
+
+main{
+    background-color: lightcoral;
+}
+
+.titre-page-main h1{
+    font-size: 3em;
+    font-family: 'Roboto', sans-serif;
+    
+    font-weight: 900;
+    text-align: center;
+    color: white;
+}
+
+
+footer{
+    background-color: lightgreen;
+}
