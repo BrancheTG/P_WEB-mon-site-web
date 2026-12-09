@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Thomas Gaspoz">
+    <meta name="keywords" content="réparations, boutique, produits de qualité">
+    <link rel="Stylesheet" type="text/css" href="media/stylesheet/style-restart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <title>Contacts</title>
+</head>
+<body>
+    <header>
+        <img class="nav-logo" src="/media/images/kof-logo.svg" alt="Logo Creat">
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Acceuil</a></li>
+                <li><a href="contenu.html">Boutique</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="titre-contact">
+            <h1>Contactez nous !</h1>
+        </div>
+        <section class="form-contact" >
+            <form>
+                <fieldset>
+                    <legend>Coordonnées</legend>
+                    <div>
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                    <div>
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="text" id="email" name="email" placeholder="votre.email@gmail.com" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Votre intérogation</legend>
+                    <div>
+                        <label for="sujet">Sujet</label>
+                        <select name="choix-sujet">
+                            <option value="produits">Nos produits</option>
+                            <option value="shop">Nos magasins</option>
+                            <option value="job">Nos jobs</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
