@@ -22,6 +22,7 @@ header{
     font-style: normal;
     font-weight: 600;
     text-align: center;
+    background-color: #38ff59;
 }
 
 .nav-logo{
@@ -50,7 +51,7 @@ body {
     position: relative;
 }
 
-.bannier-main img{
+.bannier-main .espace-libre-ban{
     display: block;
     width: 100%;
     height: 750px;
@@ -59,13 +60,13 @@ body {
 
 .bannier-main h1{
     position: absolute;
-    top: 20%;
-    left: 50%;
-    transform: translate(-50%,-50%);
+    top: 70%;
+    left: 20px;
     font-family: 'Roboto', sans-serif;
     font-weight: 900;
-    text-align: center;
+    text-align: left;
     font-size: 120px;
+    background-color: #38ff59;
 }
 
 .paragraphe-main{
@@ -73,7 +74,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-weight: 400;
     text-align: justify;
-    font-size: 16px;
+    font-size: 2rem;
     display: flex;
     justify-content: space-between;
     align-items:flex-start;
@@ -85,7 +86,10 @@ body {
 }
 
 .paragraphe-main  img{
+    display: block;
     width: 50%;
+    height: 600px;
+    object-fit: cover;
 }
 
 /*-------------Footer----------------*/
@@ -93,7 +97,7 @@ body {
 footer{
     padding: 20px;
     height: 100px;
-    background-color: rgb(156, 201, 243);
+    background-color: #38ff59;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -110,5 +114,9 @@ footer{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
+    gap: 2rem;
+}
+
+.footer-reseau img{
+    width: 40px;
 }
