@@ -1,3 +1,10 @@
+/*-------------Déclaration des variables----------------*/
+
+:root {
+    --couleur-nav: #976b48 ;
+}
+
+/*-------------Général----------------*/
 *{
     margin:0;
     padding:0;
@@ -22,7 +29,7 @@ header{
     font-style: normal;
     font-weight: 600;
     text-align: center;
-    background-color: #38ff59;
+    background-color:var(--couleur-nav);
 /* teste gradient
     background: linear-gradient(
         to bottom,
