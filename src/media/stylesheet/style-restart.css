@@ -2,7 +2,7 @@
 
 :root {
     --couleur-principal: #192BA0 ;
-    --couleur-secondaire:#F3F0E7;
+    --couleur-secondaire:#faf6ef;
 }
 
 @font-face {
@@ -29,6 +29,20 @@ mark{
     background-color: var(--couleur-principal);
 }
 
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    text-align: justify;
+    font-size: 1rem;
+}
+
+main{
+    flex:1;
+}
+
 /*-------------Header----------------*/
 
 header{
@@ -37,17 +51,9 @@ header{
     align-items:center;
     height: 150px;
     padding: 30px;
-    font-family: 'Roboto', sans-serif;
-    font-style: normal;
     font-weight: 600;
     font-size: 1.2rem;
-    text-align: center;
     background-color:var(--couleur-principal);
-/* teste gradient
-    background: linear-gradient(
-        to bottom,
-        #38ff59 55%,
-        rgba(0, 0, 0, 0) 100%);*/
 }
 
 .nav-logo{
@@ -61,37 +67,13 @@ header{
 }
 
 /*-------------Main----------------*/
-/*
-Test de fond image pour tous le site web
 
-body {
-    background-image: url("/media/Plan\ bleu\ quadrillé\ à\ bordure\ blanche.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-*/
-
+/*-------------Acceuil space----------------*/
 .bannier-main{
     position: relative;
 }
 
-.titre-contact{
-    position: relative;
-    width: 100%;
-    height: 12rem;
-}
 
-.titre-contact h1{
-    position:absolute;
-    font-family: "Archivo Black", sans-serif;
-    font-weight: 400;
-    text-align: left;
-    font-size: 5rem;
-    top: 25%;
-    left:20px ;
-}
 
 .bannier-main img{
     display: block;
@@ -114,11 +96,6 @@ body {
 }
 
 .paragraphe-main{
-    
-    font-family: 'Roboto', sans-serif;
-    font-weight: 400;
-    text-align: justify;
-    font-size: 2rem;
     display: flex;
     justify-content: space-between;
     align-items:flex-start;
@@ -127,12 +104,15 @@ body {
 }
 
 .bloc-texte-main {
-    width: 50%;
+    flex: 1;
+    min-width: 0;
 }
 
 .paragraphe-main p {
     width: 100%;
     text-align: justify;
+    font-weight: 400;
+    font-size: 2rem;
 }
 
 .paragraphe-main h3 {
@@ -144,19 +124,20 @@ body {
 }
 
 .paragraphe-main  img{
-    display: block;
-    width: 50%;
+    flex: 1;
+    min-width: 0;
     height: 600px;
     object-fit: cover;
     object-position: center;
 }
+
+/*-------------Author space----------------*/
 
 .main-author-space{
     display: flex;
     justify-content: space-around;
     align-items: center;
     flex-wrap: wrap;
-    font-family: 'Roboto',sans-serif;
     font-size: 1.1rem;
     font-weight: 400;
     padding: 30px;
@@ -176,6 +157,7 @@ body {
     background-color: var(--couleur-principal);
     padding: 30px;
     border-radius: 20px;
+    font-size: 1.5rem;
 }
 
 .bloc-text-author h3{
@@ -183,6 +165,118 @@ body {
     font-family: "Archivo Black";
     font-size: 2.5rem;
     font-weight: 400;
+}
+
+/*-------------Boutique space----------------*/
+
+.boutique-space {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.boutique-space h3 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 3.5rem;
+}
+
+.article-boutique {
+    width: 350px;
+    height: 450px;
+    padding: 10px;
+    background-color: var(--couleur-secondaire);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+
+.article-boutique img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.article-bloc-text {
+    width: 300px;
+    text-align: left;
+}
+
+.article-bloc-text h4 {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 1.1rem;
+}
+
+.article-bloc-text p {
+    max-width: 300px;
+    margin-top: 12px;
+    text-align: justify;
+}
+
+.article-bloc-text p:last-child{
+    font-weight: bold;
+}
+
+/*-------------Contact space----------------*/
+
+.titre-contact{
+    position: relative;
+    width: 100%;
+    height: 12rem;
+}
+
+.titre-contact h1{
+    position:absolute;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    text-align: left;
+    font-size: 5rem;
+    top: 25%;
+    left:20px ;
+}
+
+.form-contact {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.form-contact form {
+    width: 100%;
+    max-width: 800px;
+}
+
+.form-contact fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 5px solid var(--couleur-principal);
+    border-radius: 10px;
+    background-color: var(--couleur-secondaire);
+}
+
+.form-contact legend {
+    font-family: "Archivo Black", sans-serif;
+    font-size: 1.5rem;
+    color: var(--couleur-principal);
+    padding: 0 10px;
+}
+
+.form-contact button{
+    width: 150px;
+    height: 50px;
+    background-color: var(--couleur-principal);
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 10px;
 }
 
 /*-------------Footer----------------*/

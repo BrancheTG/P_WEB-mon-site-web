@@ -13,55 +13,61 @@
 </head>
 <body>
     <header>
-        <img class="nav-logo" src="/media/images/kof-logo-blanc.svg" alt="Logo Creat">
+        <a href="index.html">
+            <img class="nav-logo" src="/media/images/kof-logo-blanc.svg" alt="logo KOF">
+        </a>
         <nav>
             <ul class="nav-list">
                 <li><a href="index.html">Acceuil</a></li>
-                <li><a href="contenu.html">Boutique</a></li>
+                <li><a href="contenu.html">Menu</a></li>
                 <li><a href="contact.html">Contacts</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <div class="titre-contact">
-            <h1>Contactez nous !</h1>
+            <h1>Contact us !</h1>
         </div>
         <section class="form-contact" >
             <form>
                 <fieldset>
                     <legend>Coordonnées</legend>
                     <div>
-                        <label for="nom">Nom</label>
-                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                        <label for="nom">Last name</label>
+                        <input type="text" id="nom" name="nom" placeholder="Your last name..." required>
                     </div>
                     <div>
-                        <label for="prenom">Prénom</label>
-                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                        <label for="prenom">First name</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Your first name..." required>
                     </div>
                     <div>
                         <label for="email">Email</label>
-                        <input type="text" id="email" name="email" placeholder="votre.email@gmail.com" required>
+                        <input type="email" id="email" name="email" placeholder="your.email@gmail.com" required>
                     </div>
                 </fieldset>
                 <fieldset>
-                    <legend>Votre intérogation</legend>
+                    <legend>Your question</legend>
                     <div>
-                        <label for="sujet">Sujet</label>
-                        <select name="choix-sujet">
-                            <option value="produits">Nos produits</option>
-                            <option value="shop">Nos magasins</option>
-                            <option value="job">Nos jobs</option>
-                            <option value="autre">Autre</option>
+                        <label for="sujet">Theme</label>
+                        <select id="sujet" name="choix-sujet" required>
+                            <option value="produits">Our product</option>
+                            <option value="shop">Our shop</option>
+                            <option value="job">Our jobs</option>
+                            <option value="autre">Other</option>
                         </select>
-                        
+                    </div>
+                    <div>
+                        <label for="message">Your message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Write your message ....." required></textarea>
                     </div>
                 </fieldset>
+                <button type="submit">Submit</button>
             </form>
         </section>
     </main>
      <footer>
        <div class="footer-page">
-            <a href="auteur.html">A propos de nous</a>
+            <a href="auteur.html">Author</a>
         </div>
         <div class="footer-page">
             <a href="contact.html">Contacts</a>
