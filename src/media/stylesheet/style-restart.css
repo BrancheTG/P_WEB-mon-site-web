@@ -162,6 +162,7 @@ header{
     width: 450px;
     height: 450px;
     object-fit: cover;
+    border-radius:20px ;
 }
 
 .bloc-text-author{
